@@ -3,7 +3,6 @@ title: O português em Macau
 tags:
   - O português no mundo
 draft: false
-show_toc: false
 ---
 ## Antes de mais, onde fica Macau?
 

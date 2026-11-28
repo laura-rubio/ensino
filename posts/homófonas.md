@@ -4,7 +4,6 @@ summary: Tipo 3 de homonimia
 tags:
   - homonimia
 draft: false
-show_toc: false
 ---
 A homofonía é un tipo de homonimia. As palabras homófonas pronúncianse igual, mais non se escriben igual.
 

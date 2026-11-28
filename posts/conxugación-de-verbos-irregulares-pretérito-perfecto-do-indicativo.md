@@ -3,7 +3,6 @@ title: 'Conxugación de verbos irregulares: pretérito perfecto do indicativo'
 tags:
   - tempos_verbais
 draft: false
-show_toc: false
 ---
 Conxuga no pretérito perfecto do indicativo os seguintes verbos:
 

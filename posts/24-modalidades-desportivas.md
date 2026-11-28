@@ -3,7 +3,6 @@ title: 1. 24 modalidades desportivas
 tags:
   - O desporto
 draft: false
-show_toc: false
 summary: Cartões de estudo
 ---
 Vira o cartão para descobrires o nome do desporto:

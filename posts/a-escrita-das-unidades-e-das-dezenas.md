@@ -3,7 +3,6 @@ title: A escrita das unidades e das dezenas
 tags:
   - Os números em português
 draft: false
-show_toc: false
 ---
 Apesar de todos os alunos e as alunas galegos acharem que os números são muito fáceis, por alguma razão quase nunca os escrevem bem.
 

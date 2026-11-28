@@ -4,7 +4,6 @@ summary: Exercicio para practicares o pretérito perfecto do indicativo
 tags:
   - tempos_verbais
 draft: false
-show_toc: false
 ---
 ## Recursos
 

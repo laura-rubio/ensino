@@ -4,7 +4,6 @@ summary: Artigo indeterminado + preposición
 tags:
   - a_contraccion
 draft: false
-show_toc: false
 ---
 As formas do artigo indeterminado _(un, unha, uns, unhas)_ contraen coas
 preposicións _con, de_ e _en_ en galego.

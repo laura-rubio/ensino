@@ -3,7 +3,6 @@ title: Ditongo, tritongo ou hiato
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 ## Isto como é que era?
 

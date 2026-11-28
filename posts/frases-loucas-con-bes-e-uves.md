@@ -4,7 +4,6 @@ summary: (con bes e uves)
 tags:
   - problemas_be_uve
 draft: false
-show_toc: false
 ---
 Un bo truco para teres menos erros de bes e uves é inventares frases coas palabras que acostumas escribir mal. 
 

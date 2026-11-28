@@ -4,7 +4,6 @@ tags:
   - sociolinguistica
   - O português no mundo
 draft: false
-show_toc: false
 ---
 A lusofonia é o conjunto dos países que têm o português como língua oficial ou dominante. São nove: **Portugal**, **Brasil**, **Cabo Verde**, **Guiné-Bissau**, **São Tomé e Príncipe**, **Guiné Equatorial**, **Angola**, **Moçambique** e **Timor-Leste**.
 Além de nestes países, o português é língua oficial em **Macau**, uma região administrativa especial da China desde 1999.

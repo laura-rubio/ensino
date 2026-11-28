@@ -4,7 +4,6 @@ summary: Escolma de xogos do Portal das Palabras sobre este tema
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 [Os animais e as súas crías](https://portaldaspalabras.gal/xogo/os-animais-e-as-suas-crias/)
 

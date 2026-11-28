@@ -4,7 +4,6 @@ tags:
   - o_substantivo
   - O género em português
 draft: false
-show_toc: false
 ---
 Eis mais uma lista para acabar com **o costume** de atribuir género feminino a 10 palavras (+1) que são masculinas.
 

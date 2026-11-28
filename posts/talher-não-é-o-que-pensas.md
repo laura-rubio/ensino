@@ -3,7 +3,6 @@ title: Talher não é o que pensas
 tags:
   - Falsos amigos espanhol-português
 draft: true
-show_toc: false
 ---
 ## Talher
 

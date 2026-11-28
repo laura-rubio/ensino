@@ -3,7 +3,6 @@ title: 4. O roxo é a cor...
 tags:
   - As cores
 draft: false
-show_toc: false
 ---
 Da couve roxa, ideal para quem gosta de saladas coloridas.
 

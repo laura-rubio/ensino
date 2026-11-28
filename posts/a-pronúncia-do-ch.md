@@ -3,7 +3,6 @@ title: A pronúncia do ch
 tags:
   - As consoantes
 draft: false
-show_toc: false
 ---
 O dígrafo cê-agá <ch> é pronunciado como o *x* do galego. 
 

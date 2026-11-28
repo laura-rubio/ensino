@@ -3,7 +3,6 @@ title: O alfabeto português
 tags:
   - Ortografia portuguesa
 draft: false
-show_toc: false
 ---
 O alfabeto da língua portuguesa é formado por 26 letras:
 

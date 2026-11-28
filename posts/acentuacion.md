@@ -3,7 +3,6 @@ title: As regras de acentuación
 tags:
   - acentuacion
 draft: false
-show_toc: false
 ---
 Neste esquema sintetizamos as regras xerais de uso do acento gráfico en galego:
 

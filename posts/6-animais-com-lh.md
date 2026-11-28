@@ -3,7 +3,6 @@ title: 2. 6 animais com lh
 tags:
   - O ele-agá
 draft: false
-show_toc: false
 ---
 
 ## Exercício 

@@ -4,7 +4,6 @@ summary: 8 exercicios moi habituais en calquera rutina de adestramento
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 ## 1. Quecemento
 

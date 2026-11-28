@@ -3,7 +3,6 @@ title: R-E-S-P-E-C-T-(O)
 tags:
   - ortografia
 draft: false
-show_toc: false
 ---
 Quen ía pensar que o coñecemento do galego ía servir para reforzar a ortografía do inglés? Serve, si, porque a forma escrita da palabra é moi parecida nas dúas linguas. En galego escríbese **respecto** e en inglés, **respect**. Con -c- nos dous casos.
 

@@ -3,7 +3,6 @@ title: Familias numerosas
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 Antigamente, era moi habitual os pais teren moitos fillos e fillas. Tamén era moi frecuente conviviren so o mesmo teito persoas de distintas xeracións: fillos, pais, avós, tíos etc. Nos nosos días, unha familia con tres fillos é xa unha familia numerosa e son moi escasas. A maioría ten unicamente un ou dous. 
 

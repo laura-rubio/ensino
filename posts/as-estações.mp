@@ -3,7 +3,6 @@ title: As estações
 tags:
   - portugues
 draft: true
-show_toc: false
 ---
 Faz a correspondência entre os meses e as estações: 
 

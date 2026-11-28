@@ -3,7 +3,6 @@ title: Objetos da sala de aula
 tags:
   - Vocabulário
 draft: false
-show_toc: false
 summary: Exercício
 ---
 ## O que é isto?

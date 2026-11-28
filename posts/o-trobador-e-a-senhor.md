@@ -3,7 +3,6 @@ title: O amor cortés
 tags:
   - literatura
 draft: false
-show_toc: false
 ---
 ![Image](/img/trovador_senhor.jpg)
 

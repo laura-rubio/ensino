@@ -2,7 +2,6 @@
 title: 10 palavras que não têm c
 tags: []
 draft: true
-show_toc: false
 ---
 <e-moji>🚜</e-moji> Trator
 

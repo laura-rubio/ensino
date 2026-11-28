@@ -3,7 +3,6 @@ title: A preposición a e a horas
 tags:
   - As preposicións
 draft: false
-show_toc: false
 ---
 Non usar a preposición *a* coas horas e as partes do día é un erro moi habitual nos textos que escriben os alumnos de 1º da ESO. 
 

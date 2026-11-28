@@ -4,7 +4,6 @@ summary: Comprensión de textos escritos
 tags:
   - actividades_para_o_ensino_secundario
 draft: false
-show_toc: false
 ---
 <article>
 

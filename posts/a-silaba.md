@@ -3,7 +3,6 @@ title: Sílaba e tipos
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 Denominamos sílaba a cada golpe de voz con que pronunciamos unha palabra.
 

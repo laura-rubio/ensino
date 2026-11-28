@@ -11,27 +11,5 @@ layout: layouts/base.njk
     </p>
   </header>
 
-  {% if show_toc %}
-    <nav class="toc">
-      <ul>
-        {% for item in toc %}
-        <li>
-          <a href="#{{ item.slug }}">{{ item.text }}</a>
-  
-          {% if item.children.length %}
-          <ul>
-            {% for child in item.children %}
-            <li>
-              <a href="#{{ child.slug }}">{{ child.text }}</a>
-            </li>
-            {% endfor %}
-          </ul>
-          {% endif %}
-        </li>
-        {% endfor %}
-      </ul>
-    </nav>
-    {% endif %}
-
   {{ content | safe }}
 </article>

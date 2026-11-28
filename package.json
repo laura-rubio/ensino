@@ -1,0 +1,25 @@
+{
+  "name": "laurarubionet",
+  "private": true,
+  "type": "module",
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false,
+    "@parcel/watcher": false
+  },
+  "scripts": {
+    "serve": "lume build -s",
+    "build": "lume build"
+  },
+  "dependencies": {
+    "@lumeland/cms": "^1.0.3",
+    "@lumeland/core": "^1.0.5",
+    "@lumeland/lume": "^4.0.3",
+    "@lumeland/plugin-cms": "^1.0.1",
+    "@lumeland/plugin-inline": "^1.0.0",
+    "@lumeland/plugin-nunjucks": "^1.0.0",
+    "@lumeland/plugin-pagefind": "^1.0.0",
+    "@lumeland/plugin-slugify-urls": "^1.0.0",
+    "@lumeland/ssx": "^0.1.16"
+  }
+}

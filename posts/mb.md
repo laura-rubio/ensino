@@ -3,7 +3,6 @@ title: '-MB-'
 tags:
   - Letras que traballan en equipo
 draft: true
-show_toc: false
 ---
 <article>
 Lémbrate!

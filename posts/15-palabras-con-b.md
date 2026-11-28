@@ -3,7 +3,6 @@ title: 15 palabras con b
 tags:
   - problemas_be_uve
 draft: false
-show_toc: false
 ---
 Olla a imaxe e, a continuación, escribe o nome. Todas teñen B. 
 

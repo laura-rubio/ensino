@@ -3,7 +3,6 @@ title: ' Verbos tipo sentir'
 tags:
   - verbos_con_alternancia_vocálica
 draft: false
-show_toc: false
 ---
 Os verbos como *sentir* presentan unha variación tripla no vocalismo da raíz *(s**e**nt-):* 
 

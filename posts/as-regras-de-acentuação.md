@@ -3,7 +3,6 @@ title: As regras de acentuação
 tags:
   - portugues
 draft: true
-show_toc: false
 ---
 | Esdrúxulas | Graves | Agudas|
 |:------------:|:--------:|:--------:|

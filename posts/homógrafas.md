@@ -4,7 +4,6 @@ summary: Tipo 2 de homonimia
 tags:
   - homonimia
 draft: false
-show_toc: false
 ---
 As palabras homógrafas escríbense igual, mais non se pronuncian igual.
 

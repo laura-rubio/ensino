@@ -4,7 +4,6 @@ summary: Vocabulario básico para falar do traballo
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 ![](/img/chamote_agora_estou_choiando.jpg)
 

@@ -3,7 +3,6 @@ title: A pronúncia do o átono
 tags:
   - As vogais
 draft: false
-show_toc: false
 ---
 Olha as seguintes palavras, o *o* átono é o que aparece sempre a negrito. 
 

@@ -3,7 +3,6 @@ title: Isto é um saco!
 tags:
   - Vocabulário
 draft: false
-show_toc: false
 ---
 ![Image](/img/saco_cafe.jpeg){.is-horizontal}
 

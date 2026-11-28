@@ -4,7 +4,6 @@ summary: O pequeno país onde son faladas máis de 880 linguas
 tags:
   - paises_plurilingues
 draft: false
-show_toc: false
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/swjVWP7nuj8?si=2_mRtfCJST_WUlbk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 

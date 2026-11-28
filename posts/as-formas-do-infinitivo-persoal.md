@@ -6,7 +6,6 @@ summary: >-
 tags:
   - o_infinitivo_flexionado
 draft: false
-show_toc: false
 ---
 # As formas
 

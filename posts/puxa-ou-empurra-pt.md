@@ -4,7 +4,6 @@ summary: 'Puxar não é push, não!'
 tags:
   - Vocabulário
 draft: false
-show_toc: false
 ---
 Em galego/português é o contrario do inglês: 
 - empurrar = push

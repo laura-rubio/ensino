@@ -4,7 +4,6 @@ summary: Presente do indicativo
 tags:
   - verbos_pronominais
 draft: false
-show_toc: false
 ---
 Os verbos pronominais son aqueles que se conxugan cun pronome. As formas do pronome que tes de acrescentar ao verbo son: *me, te, se, nos, vos* ou *se.* 
 

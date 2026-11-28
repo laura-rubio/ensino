@@ -3,7 +3,6 @@ title: O plural das palavras acabadas em -z
 tags:
   - O número em português
 draft: false
-show_toc: false
 ---
 As palavras que acabam em *-z* fazem o plural em *-es,* mas atenta nisto 👇
 

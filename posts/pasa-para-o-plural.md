@@ -3,7 +3,6 @@ title: Pasa para o plural
 tags:
   - Singular e plural en galego
 draft: false
-show_toc: false
 ---
 Antes de comezares, revé o *post* 👉 [A formación do plural en galego](https://laurarubio.net/posts/a-formacion-do-plural-en-galego/)
 

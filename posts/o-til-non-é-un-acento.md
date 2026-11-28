@@ -4,7 +4,6 @@ tags:
   - ortografia
   - acentuacion
 draft: false
-show_toc: false
 ---
 ## O til
 Esta é a cabeza dunha alumna que acaba de descubrir que o *til* non é un acento 👇

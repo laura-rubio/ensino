@@ -3,7 +3,6 @@ title: 'O alfabeto galego '
 tags:
   - ortografia
 draft: false
-show_toc: false
 ---
 O alfabeto ou abecedario é o conxunto de letras con que se representan os sons dunha lingua.
 

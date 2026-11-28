@@ -4,7 +4,6 @@ summary: Para aprender a distinguir entre abertas e fechadas
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 ## 5 letras para 7 vogais
 

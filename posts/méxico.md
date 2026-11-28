@@ -4,7 +4,6 @@ summary: Un país con 69 linguas nacionais
 tags:
   - paises_plurilingues
 draft: false
-show_toc: false
 ---
 México é un país cunha grande diversidade lingüística. Encóntrase entre os 10 países con máis linguas orixinarias do mundo. Na América Latina ocupa o segundo lugar, despois do Brasil.
 

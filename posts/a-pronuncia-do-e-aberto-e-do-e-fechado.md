@@ -3,7 +3,6 @@ title: A pronuncia do e aberto e do e fechado
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 ## Como pronunciar o *e* aberto e o *e* fechado
 

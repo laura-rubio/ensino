@@ -4,7 +4,6 @@ tags:
   - O /z/
   - Os números em português
 draft: false
-show_toc: false
 ---
 Todos estes números têm a letra zê. O som desta letra no início de sílaba lembra muito o som que a abelha faz. Pronuncia cada número e não te esqueças de zumbir: 
 

@@ -4,7 +4,6 @@ summary: 10 palabras que non acaban en *-iño* nin en *-iña.*
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 ![Image](/img/gato-fofo.png)
 

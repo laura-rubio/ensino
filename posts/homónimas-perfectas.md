@@ -4,7 +4,6 @@ summary: Tipo 1 de homonimia
 tags:
   - homonimia
 draft: false
-show_toc: false
 ---
 As palabras homónimas perfectas son as que se escriben e se pronuncian igual. 
 

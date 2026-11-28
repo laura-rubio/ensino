@@ -4,7 +4,6 @@ summary: 'Se as usarmos, non estamos errados'
 tags:
   - a_estrutura_da_palabra
 draft: false
-show_toc: false
 ---
 ![Image](/img/marciano.jpg)
 

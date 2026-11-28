@@ -4,7 +4,6 @@ summary: ""
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 ## Exercicio 1
 

@@ -5,7 +5,6 @@ tags:
   - lexico
   - falsos_amigos
 draft: false
-show_toc: false
 ---
 ### 1. Año
 

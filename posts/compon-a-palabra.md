@@ -3,7 +3,6 @@ title: Compón a palabra
 summary: ''
 image: ''
 draft: false
-show_toc: false
 tags:
   - palabras_compostas
 ---

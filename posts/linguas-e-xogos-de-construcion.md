@@ -4,7 +4,6 @@ summary: En que se parecen?
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 Se pensares ben, a nosa lingua parécese moito a un deses xogos de construción a que todos xogamos de pequenos. Lémbraste daqueles bloquiños de cores? Eu teño pasado horas deitada no chan a xuntar uns cos outros.
 

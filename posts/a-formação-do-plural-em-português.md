@@ -3,7 +3,6 @@ title: A formação do plural em português
 tags:
   - O número em português
 draft: false
-show_toc: false
 ---
 ## 1. As palavras terminadas em vogal
 

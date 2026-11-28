@@ -3,7 +3,6 @@ title: Forma o feminino
 tags:
   - O género em português
 draft: false
-show_toc: false
 ---
 Antes de começares, revê o *post* 👉 [A formação do feminino](https://laurarubio.net/posts/a-formacao-do-feminino/)
 

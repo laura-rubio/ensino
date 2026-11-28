@@ -4,7 +4,6 @@ summary: Presente do indicativo
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 ---
 <article>
   

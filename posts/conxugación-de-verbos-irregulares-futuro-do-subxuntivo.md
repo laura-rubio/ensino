@@ -3,7 +3,6 @@ title: 'Conxugación de verbos irregulares: futuro do subxuntivo'
 tags:
   - tempos_verbais
 draft: false
-show_toc: false
 ---
 Conxuga no futuro do subxuntivo os seguintes verbos:
 

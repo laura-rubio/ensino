@@ -3,7 +3,6 @@ title: A pronúncia do e tónico e do e átono
 tags:
   - As vogais
 draft: false
-show_toc: false
 summary: (em português europeu)
 ---
 ## O *e* tónico

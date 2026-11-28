@@ -3,7 +3,6 @@ title: 'Em castelhano, clase. E em português?'
 tags:
   - Vocabulário
 draft: false
-show_toc: false
 ---
 No contexto escolar, à palavra castelhana *clase* correspondem três palavras em português: 
 

@@ -3,7 +3,6 @@ title: Contrações de artigos + preposições
 tags:
   - O artigo em português
 draft: false
-show_toc: false
 ---
 ## Artigos definidos + preposições
 As formas do artigo definido *(o, a, os, as)* contraem-se com as preposições *a, de, em* e *por* em português.

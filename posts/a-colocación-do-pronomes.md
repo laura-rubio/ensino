@@ -3,7 +3,6 @@ title: A colocación do pronome
 tags:
   - o_pronome_persoal
 draft: false
-show_toc: false
 ---
 ### Aprende en un minuto a colocar pronomes
 

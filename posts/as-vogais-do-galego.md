@@ -3,7 +3,6 @@ title: As vogais do galego
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 Cantas vogais hai en galego?
 

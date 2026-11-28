@@ -3,7 +3,6 @@ title: 'O substantivo é feminino e o artigo determinado, tamén '
 tags:
   - o_artigo
 draft: false
-show_toc: false
 summary: ''
 image: ''
 ---

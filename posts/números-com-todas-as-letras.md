@@ -4,7 +4,6 @@ summary: Escreve os números por extenso e põe à prova os teus conhecimentos!
 tags:
   - Os números em português
 draft: false
-show_toc: false
 ---
 1. Escreve os números por extenso: 
 

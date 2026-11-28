@@ -3,7 +3,6 @@ title: A sequência qua
 tags:
   - Ortografia portuguesa
 draft: false
-show_toc: false
 ---
 ![Image](/img/sou_um_pato.jpg)
 

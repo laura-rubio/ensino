@@ -3,7 +3,6 @@ title: Os meios de transporte
 tags:
   - Viagens e deslocações
 draft: false
-show_toc: false
 summary: Glossário
 ---
 <e-moji>🚗</e-moji> o carro

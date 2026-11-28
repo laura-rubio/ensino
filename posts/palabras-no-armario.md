@@ -4,7 +4,6 @@ summary: Recurso para descubrires sinónimos
 tags:
   - sinonimia
 draft: false
-show_toc: false
 ---
 A seguir, preséntoche unha serie de formas galegas que, a pesar de seren moi usadas polos falantes de portugués, case non usamos os galegos. A razón, como sempre, é que preferimos utilizar unha palabra sinónima que coincide coa castelá.
 

@@ -3,7 +3,6 @@ title: Concurso 3º ESO
 tags:
   - Concursos
 draft: true
-show_toc: false
 ---
 Descobre o intruso. Qual não usamos para falar de...
 

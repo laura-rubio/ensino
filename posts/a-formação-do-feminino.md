@@ -3,7 +3,6 @@ title: A formação do feminino
 tags:
   - O género em português
 draft: false
-show_toc: false
 ---
 ## 1. A maioria das palavras substituem o *-o* do final por *-a:* 
 

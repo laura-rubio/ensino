@@ -3,7 +3,6 @@ title: Palavras com esse duplo
 tags:
   - O esse duplo
 draft: false
-show_toc: false
 summary: Exercício
 ---
 ## Série 1

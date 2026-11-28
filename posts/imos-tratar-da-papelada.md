@@ -4,7 +4,6 @@ summary: Lista de verbos que vas ter de conxugar para lidar co papelame
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 
 ![Image](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHY4dGZmYTllMHh5YWd2ZHBwbGhveGlqeGVxNDl1d3p4cmRjbHZ3cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/H4iTqZzLoxVLp97Ige/giphy.gif)

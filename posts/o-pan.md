@@ -4,7 +4,6 @@ summary: Todas as palabras necesarias para falares do pan
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 ## Exercicio 1
 

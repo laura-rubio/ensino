@@ -3,7 +3,6 @@ title: A pronuncia do o aberto e do o fechado
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 ## Como pronunciar *o* aberto e o *o* fechado
 

@@ -3,7 +3,6 @@ title: O tónico aberto
 tags:
   - As vogais
 draft: false
-show_toc: false
 summary: 'o aberto > [ɔ]'
 ---
 ## Série 1

@@ -3,7 +3,6 @@ title: E tónico aberto
 tags:
   - As vogais
 draft: false
-show_toc: false
 summary: 'e aberto > [ε]'
 ---
 ## Série 1

@@ -1,9 +1,10 @@
-import lume from "lume/mod.ts";
-import slugifyUrls from "lume/plugins/slugify_urls.ts";
-import inline from "lume/plugins/inline.ts";
-import toc from "https://deno.land/x/lume_markdown_plugins@v0.6.0/toc.ts";
-import nunjucks from "lume/plugins/nunjucks.ts";
-import pagefind from "lume/plugins/pagefind.ts";
+import lume from "@lumeland/lume";
+import slugifyUrls from "@lumeland/plugin-slugify-urls";
+import inline from "@lumeland/plugin-inline";
+import nunjucks from "@lumeland/plugin-nunjucks";
+import pagefind from "@lumeland/plugin-pagefind";
+import lumeCms from "@lumeland/plugin-cms";
+import cms from "./_cms.ts"
 
 const site = lume({
   src: ".",
@@ -18,7 +19,7 @@ site.ignore("README.md")
   .use(inline())
   .use(nunjucks())
   .use(pagefind())
-  .use(toc())
+  .use(lumeCms({ cms }))
   .copy("favicon.ico")
   .copy("css")
   .copy("img")

@@ -3,7 +3,6 @@ title: O que é homonimia?
 tags:
   - homonimia
 draft: false
-show_toc: false
 ---
 A homonimia é unha relación entre palabras que teñen significados e orixes diferentes, mais que presentan a mesma grafía e/ou a mesma pronuncia. 
 

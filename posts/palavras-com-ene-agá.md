@@ -3,7 +3,6 @@ title: Palavras com ene-agá
 tags:
   - O ene-agá
 draft: false
-show_toc: false
 ---
 Ainda que o som é o mesmo, a forma de o representar é diferente em castelhano e em português.
 

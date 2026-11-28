@@ -3,7 +3,6 @@ title: Cartões de estudo do pretérito perfeito do indicativo
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 summary: Verbos irregulares
 ---
 ## Série 1

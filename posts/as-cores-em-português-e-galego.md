@@ -3,7 +3,6 @@ title: 2. As cores em português e galego
 tags:
   - As cores
 draft: false
-show_toc: false
 summary: Exercício
 ---
 Aprende as cores em português a partir do galego! 

@@ -3,7 +3,6 @@ title: 'Treino de verbos: pretérito perfeito do indicativo'
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 ---
 Conjuga no pretérito perfeito do indicativo os seguintes verbos: 
 

@@ -4,7 +4,6 @@ summary: Comprensión de textos orais e escritos
 tags:
   - actividades_para_o_ensino_secundario
 draft: false
-show_toc: false
 ---
 É posíbel que oíses falar estes días nos telexornais da operación Balmis. Este é o nome co que se decidiu bautizar a misión de loita contra o coronavirus en que participan as distintas forzas e corpos de seguranza do estado desde o comezo da crise sanitaria.
 

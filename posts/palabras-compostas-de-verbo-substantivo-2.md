@@ -5,7 +5,6 @@ tags:
   - palabras_compostas
 image: ''
 draft: false
-show_toc: false
 ---
 ## Verbos
 

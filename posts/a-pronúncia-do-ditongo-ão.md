@@ -3,7 +3,6 @@ title: A pronúncia do ditongo -ão
 tags:
   - As vogais
 draft: false
-show_toc: false
 ---
 ## Série 1
 

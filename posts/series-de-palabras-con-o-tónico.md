@@ -3,7 +3,6 @@ title: Series de palabras con o tónico
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 Ouve con atención e identifica como é o *o* da sílaba tónica das seguintes series de palabras. Despois, escribe aberto ou fechado no cadro.
 

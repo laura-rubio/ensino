@@ -4,7 +4,6 @@ summary: Verbos irregulares
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 ---
 ## Série 1
 

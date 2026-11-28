@@ -3,7 +3,6 @@ title: 3. Ruivos e roibos
 tags:
   - As cores
 draft: false
-show_toc: false
 ---
 Não há muitos, é verdade, apenas 2% da população mundial tem o cabelo de cor avermelhada ou laranja, mas os coitados têm o mesmo direito que os morenos e os loiros a terem um nome.
 

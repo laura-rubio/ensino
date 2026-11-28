@@ -6,7 +6,6 @@ summary: >-
 tags:
   - tempos_verbais
 draft: false
-show_toc: false
 ---
 ## Recursos
 

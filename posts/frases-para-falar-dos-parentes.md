@@ -3,7 +3,6 @@ title: Frases para falar dos parentes
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 <e-card color="1">
   <div>Ser a ovella negra da familia</div>

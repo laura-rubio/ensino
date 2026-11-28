@@ -4,7 +4,6 @@ tags:
   - O numeral
 draft: false
 summary: ''
-show_toc: false
 ---
 A idade é só un número, mais cal? Observa con atención as seguintes fotografías e tenta adiviñar a idade destes galegos famosos. Escribe o número por extenso.
 

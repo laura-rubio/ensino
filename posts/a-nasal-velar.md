@@ -3,7 +3,6 @@ title: A nasal velar
 tags:
   - sons_consonanticos
 draft: false
-show_toc: false
 ---
 ## Como é que se pronuncia?
 

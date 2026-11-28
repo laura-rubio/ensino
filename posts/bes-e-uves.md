@@ -4,7 +4,6 @@ summary: Por que non dou unha?
 tags:
   - problemas_be_uve
 draft: false
-show_toc: false
 ---
 En galego é complicado sabermos cando unha palabra se escribe con *b* e cando con *v,* porque a pronunciamos sempre da mesma maneira.
 

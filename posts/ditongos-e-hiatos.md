@@ -3,7 +3,6 @@ title: Ditongos e hiatos
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 Como os recoñezo?
 

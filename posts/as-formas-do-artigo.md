@@ -3,7 +3,6 @@ title: 'As formas do artigo '
 tags:
   - o_artigo
 draft: false
-show_toc: false
 summary: ''
 image: ''
 ---

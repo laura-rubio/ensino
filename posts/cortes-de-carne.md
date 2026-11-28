@@ -6,7 +6,6 @@ summary: >-
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 Vira o cartón para descubrires o nome que aparece habitualmente nos menús
 

@@ -2,7 +2,6 @@
 title: Serie de palabras terminadas en -ela
 summary: ''
 draft: false
-show_toc: false
 tags:
   - sons_vocalicos
 ---

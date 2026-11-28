@@ -3,7 +3,6 @@ title: Onde está o "e"?
 tags:
   - Os números em português
 draft: false
-show_toc: false
 ---
 ![Image](/img/numero_456789.jpg)
 

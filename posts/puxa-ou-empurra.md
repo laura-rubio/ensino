@@ -5,7 +5,6 @@ tags:
   - lexico
   - o_verbo
 draft: false
-show_toc: false
 ---
 En galego/portugués é o contrario do inglés: 
 - empurrar = push

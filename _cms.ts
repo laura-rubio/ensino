@@ -1,4 +1,4 @@
-import cms from "lume/cms/mod.ts";
+import cms from "@lumeland/cms";
 
 const app = cms({
   site: {
@@ -70,7 +70,6 @@ app
       "extraHead: code",
       tags,
       "draft: checkbox",
-      "show_toc: checkbox",
       {
         name: "content",
         type: "markdown",
@@ -121,7 +120,7 @@ app
     laura: "Gatuna01",
   })
   .git({
-    prodBranch: "master",
+    prodBranch: "main",
   });
 
 export default app;

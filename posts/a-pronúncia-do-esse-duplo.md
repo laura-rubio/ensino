@@ -3,7 +3,6 @@ title: A pronúncia do esse duplo
 tags:
   - O /s/
 draft: false
-show_toc: false
 summary: A pronúncia do -ss-
 ---
 A pronúncia do esse duplo em português é [s]. Pratica com as seguintes séries:

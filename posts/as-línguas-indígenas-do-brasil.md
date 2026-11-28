@@ -3,7 +3,6 @@ title: As línguas indígenas do Brasil
 tags:
   - paises_plurilingues
 draft: false
-show_toc: false
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-dKBt5btcq0?si=OPf_mb6LKIWIo7pz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 

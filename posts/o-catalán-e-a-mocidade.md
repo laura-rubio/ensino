@@ -3,7 +3,6 @@ title: O catalán e a mocidade
 tags:
   - catalão
 draft: false
-show_toc: false
 ---
 Velaquí tes 2 gráficos tirados da *Enquisa á xuventude catalá de 2022* que mostran a información máis actualizada de que dispomos sobre os usos lingüísticos da xente nova na Cataluña.
 

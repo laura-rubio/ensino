@@ -3,7 +3,6 @@ title: Series de palabras con e tónico
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 summary: ''
 ---
 Ouve con atención e identifica como é o *e* da sílaba tónica das seguintes series de palabras. Despois, escribe aberto ou fechado no cadro.

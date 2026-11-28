@@ -3,7 +3,6 @@ title: 'Treino de verbos: presente do indicativo'
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 ---
 Conjuga no presente do indicativo os seguintes verbos:
 

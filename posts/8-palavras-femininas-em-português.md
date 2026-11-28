@@ -3,7 +3,6 @@ title: 8 palavras femininas em português
 tags:
   - O género em português
 draft: false
-show_toc: false
 ---
 1. <e-moji>🚰</e-moji> **a água**
 2. <e-moji>🌉</e-moji> **a ponte**

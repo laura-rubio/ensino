@@ -3,7 +3,6 @@ title: Os graos de parentesco
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 Escribe ao pé de cada palabra, a súa sinónima: 
 

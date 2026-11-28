@@ -3,7 +3,6 @@ title: O nome desta froita non é M…
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 ![](/img/pexegos.jpg)
 

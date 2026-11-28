@@ -3,7 +3,6 @@ title: '-cia ou -za?'
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 Xunta as sílabas de cada cor e forma palabras acabadas en *-cia* ou en *-za:*
 

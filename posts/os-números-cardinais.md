@@ -3,7 +3,6 @@ title: Os números cardinais
 tags:
   - Os números em português
 draft: false
-show_toc: false
 ---
 Completa as séries numéricas:
 

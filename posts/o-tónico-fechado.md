@@ -3,7 +3,6 @@ title: O tónico fechado
 tags:
   - As vogais
 draft: false
-show_toc: false
 summary: 'o fechado > [o]'
 ---
 ## Série 1

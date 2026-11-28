@@ -3,7 +3,6 @@ title: Vogais medias abertas e fechadas
 tags:
   - sons_vocalicos
 draft: true
-show_toc: false
 ---
 # Aprende a distinguir vogais abertas e fechadas co #DígochoEu
 

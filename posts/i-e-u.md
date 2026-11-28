@@ -4,7 +4,6 @@ summary: Cando os acentuamos?
 tags:
   - acentuacion
 draft: false
-show_toc: false
 ---
 Acentuámolos sempre nestes dous casos:
 

@@ -4,7 +4,6 @@ summary: 'Lista de palabras en que a pronuncia do x é  [ks]'
 tags:
   - sons_consonanticos
 draft: false
-show_toc: false
 ---
 Hoxe imos debruzarnos sobre 10 palabras que é moi habitual ouvirmos cunha pronuncia errada. A incorrección consiste en pronunciarmos o *x* como en *queixa* ou en *lixo*, cando o son que deberiamos producir é o mesmo que en *tórax ou* en *experto.*
 

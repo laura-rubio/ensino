@@ -4,7 +4,6 @@ summary: '[ʃ] vs. [ks]'
 tags:
   - sons_consonanticos
 draft: false
-show_toc: false
 ---
 O x ten en galego dúas pronuncias distintas: como en _xeado_ e como en _sexto._
 

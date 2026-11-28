@@ -3,7 +3,6 @@ title: 'Quando for grande, quero ser...'
 tags:
   - O trabalho
 draft: false
-show_toc: false
 summary: Exercício
 ---
 Completa com a palavra adequada: 

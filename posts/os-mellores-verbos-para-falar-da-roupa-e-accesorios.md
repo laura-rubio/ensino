@@ -3,7 +3,6 @@ title: Os mellores verbos para falar da roupa e accesorios
 tags:
   - lexico
 draft: false
-show_toc: false
 summary: 'Non valen todos, non!'
 ---
 Eu non recomendo ~~levar~~ 🙅‍♀ Tes opcións moito mellores!

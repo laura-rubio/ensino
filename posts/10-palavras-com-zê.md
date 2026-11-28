@@ -3,7 +3,6 @@ title: 10 palavras com zê
 tags:
   - O /z/
 draft: false
-show_toc: false
 ---
 10 palavras com zê para treinares a pronúncia do som que a abelha faz: 
 

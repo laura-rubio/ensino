@@ -3,7 +3,6 @@ title: A pronúncia do ç
 tags:
   - O /s/
 draft: false
-show_toc: false
 ---
 A pronuncia do cê cedilhado em português é [s]. Pratica com as seguintes séries: 
 

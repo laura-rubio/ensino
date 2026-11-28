@@ -3,7 +3,6 @@ title: Animais con hiato
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 ## Lémbraste?
 

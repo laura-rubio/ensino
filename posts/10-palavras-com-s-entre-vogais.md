@@ -3,7 +3,6 @@ title: 10 palavras com -s- entre vogais
 tags:
   - O /z/
 draft: false
-show_toc: false
 ---
 10 palavras com -s- entre vogais para treinares a pronúncia do som que a abelha faz:
 

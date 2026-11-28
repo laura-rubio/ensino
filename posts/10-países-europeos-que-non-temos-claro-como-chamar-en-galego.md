@@ -7,7 +7,6 @@ tags:
   - lexico
 draft: false
 image: ''
-show_toc: false
 ---
 ## Comezamos!
 

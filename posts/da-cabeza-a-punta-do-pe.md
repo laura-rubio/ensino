@@ -4,7 +4,6 @@ summary: Todos os nomes das partes do corpo.
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 Deixo a seguir a ligazón a dous recursos marabillosos para estudares o léxico do corpo humano:
 

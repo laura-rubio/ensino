@@ -3,7 +3,6 @@ title: 'Conxugación de verbos irregulares: presente do indicativo'
 tags:
   - tempos_verbais
 draft: false
-show_toc: false
 ---
 Conxuga no presente do indicativo os seguintes verbos:
 

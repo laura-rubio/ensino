@@ -3,7 +3,6 @@ title: 'O par perfecto: artigos e substantivos'
 tags:
   - o_artigo
 draft: false
-show_toc: false
 ---
 Todo o mundo sabe que o artigo e o substantivo non poden estar afastados un do outro. 
 

@@ -3,7 +3,6 @@ title: Palavras apenas usadas no plural
 tags:
   - O número em português
 draft: false
-show_toc: false
 ---
 1. <e-moji>« »</e-moji> as aspas
 2. <e-moji>🎧</e-moji> os auscultadores

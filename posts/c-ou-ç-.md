@@ -3,7 +3,6 @@ title: C ou Ç?
 tags:
   - Ortografia portuguesa
 draft: false
-show_toc: false
 ---
 <e-layout>
 <e-tag color=1>força</e-tag>

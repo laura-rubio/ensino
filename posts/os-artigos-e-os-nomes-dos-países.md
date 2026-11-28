@@ -3,7 +3,6 @@ title: Os artigos e os nomes dos países
 tags:
   - O artigo em português
 draft: false
-show_toc: false
 ---
 Pode parecer que este é um exercício de Geografia, mas não é. Este é um exercício para aprenderes que em português é muito habitual os nomes de países irem precedidos de um artigo definido (*o, a, os, as)*.  
 

@@ -3,7 +3,6 @@ title: A pronuncia das vogais con acento diacrítico
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 Ouve con atención o audio e, a continuación, escribe aberto ou fechado no cadro. 
 

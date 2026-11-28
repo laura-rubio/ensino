@@ -3,7 +3,6 @@ title: O plural das palavras acabadas em -ão
 tags:
   - O número em português
 draft: false
-show_toc: false
 ---
 Aprende o plural das palavras acabadas em *-ão* em dois simples passos:
 

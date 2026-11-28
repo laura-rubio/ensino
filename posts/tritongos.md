@@ -3,7 +3,6 @@ title: Tritongos
 tags:
   - silaba
 draft: false
-show_toc: false
 ---
 Tres vogais seguidas que se pronuncian nunha mesma sílaba forman un tritongo. Os tritongos presentan a seguinte estrutura: 
 

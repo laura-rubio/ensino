@@ -3,7 +3,6 @@ title: Frutos
 tags:
   - Vocabulário
 draft: true
-show_toc: false
 ---
 Ouve e lê o pequeno poema de Eugénio de Andrade.
 

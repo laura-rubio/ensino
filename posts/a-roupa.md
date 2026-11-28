@@ -4,7 +4,6 @@ summary: Escolma de xogos do Portal das Palabras
 tags:
   - lexico
 draft: false
-show_toc: false
 ---
 [Só unha vale: A roupa](https://portaldaspalabras.gal/xogo/a-roupa/) 
 

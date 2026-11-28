@@ -3,7 +3,6 @@ title: Concurso 2º ESO
 tags:
   - Concursos
 draft: true
-show_toc: false
 ---
 1. Qual destas formas não se usa em português para dizer "I love you"?
 

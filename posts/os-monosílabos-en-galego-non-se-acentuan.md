@@ -4,7 +4,6 @@ summary: Ou si?
 tags:
   - acentuacion
 draft: false
-show_toc: false
 ---
 Non se acentúan, non. Segundo as *Normas ortográficas e morfolóxicas do idioma galego* (NOMIG, 2003) as palabras monosílabas non se acentúan en galego.
 

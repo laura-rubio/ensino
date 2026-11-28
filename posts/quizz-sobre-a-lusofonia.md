@@ -3,7 +3,6 @@ title: Quizz sobre a lusofonia
 tags:
   - Cultura dos países lusófonos
 draft: false
-show_toc: false
 ---
 1. Quantos países têm como língua oficial o português?
 

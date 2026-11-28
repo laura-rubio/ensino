@@ -3,7 +3,6 @@ title: Passa para o plural
 tags:
   - O número em português
 draft: false
-show_toc: false
 ---
 Antes de começares, revê o *post* 👉 [A formação do plural em português](https://laurarubio.net/posts/a-formacao-do-plural-em-portugues/)
 

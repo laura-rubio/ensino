@@ -3,7 +3,6 @@ title: Os substantivos epicenos
 tags:
   - O género em português
 draft: false
-show_toc: false
 ---
 Os substantivos epicenos são nomes de animais que têm apenas uma forma (masculina ou feminina) para designar os dois sexos. 
 

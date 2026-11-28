@@ -3,7 +3,6 @@ title: As formas do artigo em português
 tags:
   - O artigo em português
 draft: false
-show_toc: false
 ---
 ## Artigo definido
 

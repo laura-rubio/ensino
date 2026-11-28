@@ -4,7 +4,6 @@ summary: Para aprender a distinguir entre abertas e fechadas
 tags:
   - sons_vocalicos
 draft: false
-show_toc: false
 ---
 Ouve con atención e identifica como é o *e* e o *o* da sílaba tónica das seguintes series de palabras:
 

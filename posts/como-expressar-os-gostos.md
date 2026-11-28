@@ -3,7 +3,6 @@ title: Como expressar os gostos
 tags:
   - Vocabulário
 draft: true
-show_toc: false
 ---
 <e-moji> + </e-moji>
 

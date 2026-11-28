@@ -4,7 +4,6 @@ summary: 2 fórmulas básicas para o seu uso
 tags:
   - o_infinitivo_flexionado
 draft: false
-show_toc: false
 ---
 ## Fórmula 1
 

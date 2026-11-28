@@ -3,7 +3,6 @@ title: Brincamos co alfabeto?
 tags:
   - ortografia
 draft: false
-show_toc: false
 ---
 ## O reto do alfabeto
 

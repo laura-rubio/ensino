@@ -3,7 +3,6 @@ title: 1. Um mundo a cores
 tags:
   - As cores
 draft: false
-show_toc: false
 ---
 Os cientistas estimam que existam cerca de 10 milhões de cores no mundo! 
 

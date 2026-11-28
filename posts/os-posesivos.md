@@ -3,7 +3,6 @@ title: Os posesivos
 tags:
   - o_posesivo
 draft: false
-show_toc: false
 ---
 # Ben falado! Os posesivos meu, teu, seu
 

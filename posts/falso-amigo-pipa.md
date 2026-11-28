@@ -4,7 +4,6 @@ tags:
   - lexico
   - falsos_amigos
 draft: false
-show_toc: false
 summary: ''
 ---
 ![](/img/pipas_de_vinho.jpg)

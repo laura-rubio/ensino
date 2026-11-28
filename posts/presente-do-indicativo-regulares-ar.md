@@ -3,7 +3,6 @@ title: Verbos regulares em -ar
 tags:
   - Conjugações verbais
 draft: false
-show_toc: false
 summary: Presente do indicativo
 ---
 <article>
