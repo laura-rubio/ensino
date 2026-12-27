@@ -10,15 +10,20 @@ Os cientistas estimam que existam cerca de 10 milhões de cores no mundo!
 
 Calma! não é preciso aprenderes o nome de todas. Por enquanto, chega com saberes as que estão listadas aqui. 
 
-Antes de começares, um lembrete rápido: 
+Antes de começares, duas notas importantes: 
 
 <article>
-A palavra cor é feminina em galego e em português, mas os nomes das cores são masculinos.
 
-Exemplo: 
+☝️ A palavra *cor* é feminina em galego e em português, mas os nomes das cores são masculinos.
 
-Qual é a tua cor favorita?
-A minha cor favorita é o roxo.
+Exemplo:
+
+— Qual é a tua cor favorita?
+
+— A minha cor favorita é o roxo.
+
+✌️ O *o* da palavra *cor* é fechado. Pronuncia corretamente!
+
 </article>
 
 - - -

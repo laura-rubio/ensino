@@ -45,7 +45,7 @@ Vira o cartón para descubrires o nome que aparece habitualmente nos menús
 </e-card>
 
 <e-card color="8">
-  <div>Coxa, zanco de polo / coxiñas de polo</div>
+  <div>Coxa / coxiñas de polo</div>
   <div>Muslo de pollo / muslitos de pollo (es)</div>
 </e-card>
 
@@ -130,6 +130,6 @@ Vira o cartón para descubrires o nome que aparece habitualmente nos menús
 </e-card>
 
 <e-card color="5">
-  <div>Pa</div>
+  <div>Xarrete de porco</div>
   <div>Codillo (es)</div>
 </e-card>
