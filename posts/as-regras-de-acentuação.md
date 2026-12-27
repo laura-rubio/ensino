@@ -41,11 +41,11 @@ draft: false
   </tr>
   <tr>
     <td>2. Terminadas no ditongo <span style="font-style:italic">ei(s)</span>, seguido ou não de <span style="font-style:italic">s</span></td>
-    <td>Exemplos:<br><br><span style="font-style:italic">-ei(s): incríveis, répteis, telemóveis, têxteis</span></td>
+    <td>Exemplos:<br><br><span style="font-style:italic">-ei(s): hóquei, incríveis, répteis, telemóveis, têxteis</span></td>
   </tr>
   <tr>
     <td>3. Terminadas nos ditongos nasais <span style="font-style:italic">ã(s), ão(s)</span></td>
-    <td>Exemplos:<br><br><span style="font-style:italic">-ã(s), -ão(s) órfã(s), órfão(s), órgão(s), bênção</span></td>
+    <td>Exemplos:<br><br><span style="font-style:italic">-ã(s), -ão(s): órfã(s), órfão(s), órgão(s), bênção</span></td>
   </tr>
   <tr>
     <td>4. Terminadas em <span style="font-style:italic">um</span> e <span style="font-style:italic">uns</span></td>
@@ -53,7 +53,7 @@ draft: false
   </tr>
   <tr>
     <td>5. Terminadas nas consoantes <span style="font-style:italic">l, n, r, x</span> e no grupo <span style="font-style:italic">ps</span></td>
-    <td>Exemplos:<br><br><span style="font-style:italic">-l: acessível, ágil, cônsul, incrível, réptil, telemóvel, têxtil</span><br><br><span style="font-style:italic">-n: abdómen, cólon hífen, íman, náilon<br></span><br><span style="font-style:italic">-r: açúcar, carácter, dólar, fémur, líder, âmbar</span><br><br><span style="font-style:italic">-x: tórax, clímax</span><br><br><span style="font-style:italic">-ps: bíceps, tríceps, quadríceps, fórceps</span></td>
+    <td>Exemplos:<br><br><span style="font-style:italic">-l: acessível, ágil, cônsul, incrível, réptil, telemóvel, têxtil</span><br><br><span style="font-style:italic">-n: abdómen, cólon, hífen, íman, náilon<br></span><br><span style="font-style:italic">-r: açúcar, carácter, dólar, fémur, líder, âmbar</span><br><br><span style="font-style:italic">-x: tórax, clímax</span><br><br><span style="font-style:italic">-ps: bíceps, tríceps, quadríceps, fórceps</span></td>
   </tr>
 </tbody>
 </table>
@@ -90,7 +90,7 @@ draft: false
   </tr>
   <tr>
     <td>1. Constituem uma sílaba sozinhos, depois de outra vogal</td>
-    <td>Exemplos:<br><span style="font-style:italic">ciúme, conteúdo, miúda, viúva, maiúscula, aí, ruído, Suíça, prejuízo, incluído</span></td>
+    <td>Exemplos:<br><span style="font-style:italic">ciúme, conteúdo, miúda, viúva, aí, ruído, Suíça, prejuízo, incluído</span></td>
   </tr>
   <tr>
     <td>2. São seguidos de <span style="font-style:italic">s</span><br><br>Não se acentuam quando seguidos de outra consoante diferente de <span style="font-style:italic">s</span><br>  ou precedidos de ditongo</td>
