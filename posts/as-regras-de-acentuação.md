@@ -16,7 +16,7 @@ draft: false
     <td>1. Terminadas nas vogais <span style="font-style:italic">a, e, o</span> (Comp<span style="font-weight:bold">o</span>st<span style="font-weight:bold">e</span>l<span style="font-weight:bold">a</span>), seguidas ou não de <span style="font-style:italic">s</span><br><br>Exemplos: <br><br>-<span style="font-style:italic">á(s): olá, amarás, deixá-lo, chá(s), gás, já, oxalá</span></br><br><span style="font-style:italic">-é(s)</span> ou <span style="font-style:italic">-ê(s): até, café(s), pé(s), português, três, você(s), entendê-lo</span></br><br><span style="font-style:italic">-ó(s)</span> ou <span style="font-style:italic">-ô(s): avó(s), nós, pó, avô(s), champô(s), robô(s)</span></br></td>
   </tr>
   <tr>
-    <td>2. Terminadas nos ditongos abertos <span style="font-style:italic">éi(s), éu(s), ói(s),</span> seguidos ou não de <span style="font-style:italic">s</span><br><br>Exemplos:<br><br><span style="font-style:italic">-éi(s): anéis, fiéis, hotéis, papéis, pincéis</span><br><br>-<span style="font-style:italic">éu(s): céu, chapéus, troféu, réu<br></span><br>-<span style="font-style:italic">ói(s): caracóis, dói, espanhóis, heróis, constrói</span></td>
+    <td>2. Terminadas nos ditongos abertos <span style="font-style:italic">éi, éu, ói,</span> seguidos ou não de <span style="font-style:italic">s</span><br><br>Exemplos:<br><br><span style="font-style:italic">-éi(s): anéis, fiéis, hotéis, papéis, pincéis</span><br><br>-<span style="font-style:italic">éu(s): céu, chapéus, troféu, réu<br></span><br>-<span style="font-style:italic">ói(s): caracóis, dói, espanhóis, heróis, constrói</span></td>
   </tr>
   <tr>
     <td rowspan="2">De mais de uma sílaba</td>
@@ -40,12 +40,12 @@ draft: false
     <td>Exemplos:<br><br><span style="font-style:italic">-i(s): grátis, lápis, pénis, táxi(s), tsunâmi(s)</span> <br><br><span style="font-style:italic">-u(s): vírus, bónus, húmus</span></td>
   </tr>
   <tr>
-    <td>2. Terminadas no ditongo <span style="font-style:italic">ei(s)</span>, seguido ou não de <span style="font-style:italic">s</span></td>
+    <td>2. Terminadas no ditongo <span style="font-style:italic">ei</span>, seguido ou não de <span style="font-style:italic">s</span></td>
     <td>Exemplos:<br><br><span style="font-style:italic">-ei(s): hóquei, incríveis, répteis, telemóveis, têxteis</span></td>
   </tr>
   <tr>
-    <td>3. Terminadas nos ditongos nasais <span style="font-style:italic">ã(s), ão(s)</span></td>
-    <td>Exemplos:<br><br><span style="font-style:italic">-ã(s), -ão(s): órfã(s), órfão(s), órgão(s), bênção</span></td>
+    <td>3. Terminadas nos ditongos nasais <span style="font-style:italic">ã, ão,</span> seguidos ou não de <span style="font-style:italic">s</span></td>
+    <td>Exemplos:<br><br><span style="font-style:italic">-ã(s), -ão(s): órfã(s), órfão(s), órgão(s), bênção(s)</span></td>
   </tr>
   <tr>
     <td>4. Terminadas em <span style="font-style:italic">um</span> e <span style="font-style:italic">uns</span></td>

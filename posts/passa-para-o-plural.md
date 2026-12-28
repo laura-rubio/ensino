@@ -468,3 +468,18 @@ Digita **AltGr + 4** ou **Ctrl + Alt + 4** antes da vogal
 - <e-moji>👋</e-moji>adeus: <e-answer>adeuses</e-answer>
 
 <e-validate>Verifica as respostas</e-validate>
+
+## 32. Passa para o plural
+
+- <e-moji>🫛</e-moji>ervilha: <e-answer>ervilhas</e-answer>
+- <e-moji>🛞</e-moji>pneu: <e-answer>pneus</e-answer>
+- <e-moji>🧗‍♂️</e-moji>escalador: <e-answer>escaladores</e-answer>
+- <e-moji>🐗</e-moji>javali: <e-answer>javalis</e-answer>
+- <e-moji>✖️</e-moji>multiplicação: <e-answer>multiplicações</e-answer>
+- <e-moji>🧚‍♀️</e-moji>fada: <e-answer>fadas</e-answer>
+- <e-moji>😮</e-moji>incrível: <e-answer>incríveis</e-answer>
+- <e-moji>🏋🏻</e-moji>halterofilista: <e-answer>halterofilistas</e-answer>
+- <e-moji>🇾</e-moji> ípsilon: <e-answer>ipsílones</e-answer>
+- <e-moji>🥩</e-moji>bife: <e-answer>bifes</e-answer>
+
+<e-validate>Verifica as respostas</e-validate>
