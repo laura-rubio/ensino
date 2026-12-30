@@ -204,7 +204,7 @@ Digita **AltGr + 4** ou **Ctrl + Alt + 4** antes da vogal
 - <e-moji>⛔</e-moji>sinal: <e-answer>sinais</e-answer>
 - <e-moji>🫧</e-moji>bolha: <e-answer>bolhas</e-answer>
 - <e-moji>🦡</e-moji>texugo: <e-answer>texugos</e-answer>
-- <e-moji>🌋</e-moji>vulcão: <e-answer>vulcões</e-answer>
+- <e-moji>🗻</e-moji>vulcão: <e-answer>vulcões</e-answer>
 - <e-moji>🤱</e-moji>mãe: <e-answer>mães</e-answer>
 - <e-moji>🖨️</e-moji>impressora: <e-answer>impressoras</e-answer>
 - <e-moji>🧀</e-moji>queijo: <e-answer>queijos</e-answer>
@@ -413,7 +413,7 @@ Digita **AltGr + 4** ou **Ctrl + Alt + 4** antes da vogal
 
 - <e-moji>🐹</e-moji>hámster: <e-answer>hámsteres</e-answer>
 - <e-moji>⛓️</e-moji>cadeia: <e-answer>cadeias</e-answer>
-- <e-moji>🧌 </e-moji>trol: <e-answer>tróis</e-answer>
+- <e-moji>🐅</e-moji>tigre: <e-answer>tigres</e-answer>
 - <e-moji>⛏️</e-moji>picareta: <e-answer>picaretas</e-answer>
 - <e-moji>🪏</e-moji>pá: <e-answer>pás</e-answer>
 - <e-moji>🦧</e-moji>orangotango: <e-answer>orangotangos</e-answer>
@@ -481,5 +481,20 @@ Digita **AltGr + 4** ou **Ctrl + Alt + 4** antes da vogal
 - <e-moji>🏋🏻</e-moji>halterofilista: <e-answer>halterofilistas</e-answer>
 - <e-moji>🇾</e-moji> ípsilon: <e-answer>ipsílones</e-answer>
 - <e-moji>🥩</e-moji>bife: <e-answer>bifes</e-answer>
+
+<e-validate>Verifica as respostas</e-validate>
+
+## 33. Passa para o plural
+
+- <e-moji>👰</e-moji>véu: <e-answer>véus</e-answer>
+- <e-moji>🥞</e-moji>panqueca: <e-answer>panquecas</e-answer>
+- <e-moji>📷</e-moji>câmara: <e-answer>câmaras</e-answer>
+- <e-moji>🌋</e-moji>erupção: <e-answer>erupções</e-answer>
+- <e-moji>👗</e-moji>vestido: <e-answer>vestidos</e-answer>
+- <e-moji>🍴</e-moji>talher: <e-answer>talheres</e-answer>
+- <e-moji>🤺</e-moji>esgrimista: <e-answer>esgrimistas</e-answer>
+- <e-moji>🩺</e-moji>estetoscópio: <e-answer>estetoscópios</e-answer>
+- <e-moji>🧌 </e-moji>trol: <e-answer>tróis</e-answer>
+- <e-moji>🦞</e-moji>lagosta: <e-answer>lagostas</e-answer>
 
 <e-validate>Verifica as respostas</e-validate>
