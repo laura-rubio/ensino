@@ -6,9 +6,9 @@ draft: false
 ---
 ## Talher
 
-![Imagem](/img/talher_oficina.jpg){.is-horizontal}
+![Imagem](/img/talheres.jpg){.is-horizontal}
 
-A peça usada à mesa para comer é o *talher.* Os talheres principais são o garfo, a faca e a colher. 
+A peça usada à mesa para comer é o *talher.* Os talheres principais são a faca, a colher e o garfo. 
 
 ## Oficina
 
